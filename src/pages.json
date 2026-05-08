@@ -1,0 +1,50 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "拼豆图案",
+        "navigationBarBackgroundColor": "#FF6B6B",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/editor/index",
+      "style": {
+        "navigationBarTitleText": "新建图案",
+        "navigationBarBackgroundColor": "#FF6B6B",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/preview/index",
+      "style": {
+        "navigationBarTitleText": "图案预览",
+        "navigationBarBackgroundColor": "#FF6B6B",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/palette/index",
+      "style": {
+        "navigationBarTitleText": "色板管理",
+        "navigationBarBackgroundColor": "#FF6B6B",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/my-patterns/index",
+      "style": {
+        "navigationBarTitleText": "我的图案",
+        "navigationBarBackgroundColor": "#FF6B6B",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "拼豆图案",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F5F5"
+  }
+}

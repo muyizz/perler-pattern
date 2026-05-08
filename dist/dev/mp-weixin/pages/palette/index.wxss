@@ -1,0 +1,88 @@
+
+.palette-page.data-v-9a495671 {
+  padding: 24rpx;
+  padding-bottom: 48rpx;
+}
+.header.data-v-9a495671 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+  flex-wrap: wrap;
+}
+.header-title.data-v-9a495671 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+}
+.header-count.data-v-9a495671 {
+  font-size: 24rpx;
+  color: #999;
+}
+.add-btn.data-v-9a495671 {
+  margin-left: auto;
+  background: #ff6b6b;
+  color: #fff;
+  padding: 10rpx 24rpx;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+}
+.category-section.data-v-9a495671 {
+  margin-bottom: 24rpx;
+}
+.category-title.data-v-9a495671 {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 12rpx;
+  padding-left: 4rpx;
+}
+.color-list.data-v-9a495671 {
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+.color-item.data-v-9a495671 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  background: #fff;
+  padding: 14rpx 20rpx;
+  border-radius: 12rpx;
+}
+.color-item.builtin .color-actions.data-v-9a495671 {
+  visibility: hidden;
+}
+.color-dot.data-v-9a495671 {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 50%;
+  border: 2rpx solid #e0e0e0;
+  flex-shrink: 0;
+}
+.color-info.data-v-9a495671 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.color-name.data-v-9a495671 {
+  font-size: 28rpx;
+  color: #333;
+}
+.color-hex.data-v-9a495671 {
+  font-size: 22rpx;
+  color: #aaa;
+}
+.color-actions.data-v-9a495671 {
+  display: flex;
+  gap: 16rpx;
+}
+.action-edit.data-v-9a495671 {
+  font-size: 24rpx;
+  color: #4682b4;
+}
+.action-delete.data-v-9a495671 {
+  font-size: 24rpx;
+  color: #ff5252;
+}

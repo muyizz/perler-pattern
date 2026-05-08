@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "图案预览",
+  "navigationBarBackgroundColor": "#FF6B6B",
+  "navigationBarTextStyle": "white",
+  "usingComponents": {
+    "material-list": "../../components/MaterialList",
+    "step-guide": "../../components/StepGuide"
+  }
+}

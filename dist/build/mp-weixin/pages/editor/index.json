@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "新建图案",
+  "navigationBarBackgroundColor": "#FF6B6B",
+  "navigationBarTextStyle": "white",
+  "usingComponents": {
+    "image-uploader": "../../components/ImageUploader",
+    "grid-config-panel": "../../components/GridConfigPanel",
+    "processing-modal": "../../components/ProcessingModal"
+  }
+}

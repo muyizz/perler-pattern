@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "色板管理",
+  "navigationBarBackgroundColor": "#FF6B6B",
+  "navigationBarTextStyle": "white",
+  "usingComponents": {
+    "palette-editor": "../../components/PaletteEditor"
+  }
+}
